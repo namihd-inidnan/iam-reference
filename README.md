@@ -172,7 +172,7 @@ Primary areas of contribution:
 * Standalone .NET policy service
 * Joint authorization decision pipeline
 
-### Project Teammate
+### Nandini
 
 Primary areas of contribution:
 
